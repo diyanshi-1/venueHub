@@ -9,7 +9,7 @@ Premium vanilla HTML, CSS, and JavaScript venue booking UI prototype.
 - `app.js` - search filtering, routing, calendar logic, chat updates, form handling, admin approvals
 - `server.js` - local prototype server that saves data into Desktop files
 - `startVenueHub.bat` - double-click launcher for the local prototype
-- `data/` - generated JSON and CSV files for users, venues, bookings, and chats
+- `data/` - generated at runtime by the local server (not committed; contains local user/booking data)
 - `BACKEND_IMPLEMENTATION.md` - Firebase backend plan, APIs, rules, data model, and deployment guide
 
 ## Open
@@ -28,11 +28,11 @@ http://localhost:4173
 
 You can also double-click `startVenueHub.bat`.
 
-Public visitors see only the homepage until they log in. The prototype supports user, client, venue owner, and guarded admin modes.
+Public visitors see only the homepage until they log in. The prototype supports user, client, venue owner, and guarded admin modes. Admin access is disabled in the public demo.
 
 ## Local File Storage
 
-The prototype writes data into:
+The prototype writes local data at runtime into a `data/` folder (git-ignored, never committed):
 
 - `data/users.json` and `data/users.csv`
 - `data/ownerProfile.json` and `data/ownerProfile.csv`
