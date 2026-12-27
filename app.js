@@ -460,7 +460,7 @@ function unlockAdmin() {
     qs("#adminPasscode").focus();
     return;
   }
-  if (passcode !== "admin12") {
+  if (passcode !== (window.__VENUEHUB_ADMIN_PASSCODE__ || "")) {
     toast("Incorrect admin passcode.");
     return;
   }

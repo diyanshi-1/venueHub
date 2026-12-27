@@ -28,7 +28,7 @@ http://localhost:4173
 
 You can also double-click `startVenueHub.bat`.
 
-Public visitors see only the homepage until they log in. The prototype supports user, client, venue owner, and guarded admin modes. For demo admin access, use the modal's admin passcode `admin12`.
+Public visitors see only the homepage until they log in. The prototype supports user, client, venue owner, and guarded admin modes.
 
 ## Local File Storage
 
